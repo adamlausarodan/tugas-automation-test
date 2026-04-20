@@ -83,9 +83,9 @@ jobs:
 
       - name: Start PHP Server
         run: |
-          nohup php -S 127.0.0.1:8080 -t frontend &
+          nohup php -S 127.0.0.1:8081-t frontend &
           sleep 3
-          curl -f http://127.0.0.1:8080/ || (echo "PHP server failed to start" && exit 1)
+          curl -f http://127.0.0.1:8081 || (echo "PHP server failed to start" && exit 1)
 
       - name: Setup Chrome
         uses: browser-actions/setup-chrome@v1
